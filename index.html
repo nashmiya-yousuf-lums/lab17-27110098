@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dera Chai &amp; Co. | Slow chai, warm company.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="brand">Dera Chai &amp; Co.</div>
+  <nav><a class="active" href="index.html">Home</a><a href="about.html">Our Story</a><a href="#contact">Contact</a></nav>
+</header>
+
+<div class="hero">
+  <h1>Dera Chai &amp; Co.</h1>
+  <p>Slow chai, warm company.</p>
+  <a class="btn" href="#menu">See the menu</a>
+</div>
+
+<section id="menu">
+  <h2>Our Menu</h2>
+  <p>Brewed fresh, served warm. Every cup is made to order.</p>
+
+  <h3>Chai</h3>
+  <div class="grid">
+    <div class="card"><div class="emoji">☕</div><h4>Doodh Patti Chai</h4><p>Strong, creamy tea simmered with fresh milk.</p><div class="price">Rs. 150</div></div>
+    <div class="card"><div class="emoji">🌿</div><h4>Kashmiri Pink Chai</h4><p>Rosy, nutty and lightly salted, topped with pistachios.</p><div class="price">Rs. 350</div></div>
+    <div class="card"><div class="emoji">🫚</div><h4>Karak Adrak Chai</h4><p>Bold tea with fresh ginger and a hint of cardamom.</p><div class="price">Rs. 200</div></div>
+  </div>
+
+  <h3>Snacks</h3>
+  <div class="grid">
+    <div class="card"><div class="emoji">🥟</div><h4>Chicken Samosa</h4><p>Crisp pastry with spiced chicken, served with chutney.</p><div class="price">Rs. 120</div></div>
+    <div class="card"><div class="emoji">🍞</div><h4>Anda Paratha</h4><p>Flaky paratha folded around a soft masala omelette.</p><div class="price">Rs. 280</div></div>
+    <div class="card"><div class="emoji">🍪</div><h4>Nankhatai Plate</h4><p>Six buttery shortbread biscuits baked every morning.</p><div class="price">Rs. 250</div></div>
+  </div>
+
+  <h3>Sweets</h3>
+  <div class="grid">
+    <div class="card"><div class="emoji">🍮</div><h4>Gajar Halwa</h4><p>Slow-cooked carrot dessert with khoya and almonds.</p><div class="price">Rs. 400</div></div>
+    <div class="card"><div class="emoji">🍯</div><h4>Gulab Jamun</h4><p>Two warm milk dumplings soaked in rose syrup.</p><div class="price">Rs. 220</div></div>
+  </div>
+</section>
+
+<section id="about">
+  <h2>About Us</h2>
+  <p>Dera Chai &amp; Co. started as a small roadside dera in Lahore, where friends gathered to talk over a hot cup. Today we keep the same spirit: honest ingredients, unhurried service and a seat for everyone. <a href="about.html" style="color:var(--green)">Read our story →</a></p>
+</section>
+
+<section id="contact">
+  <h2>Contact &amp; Orders</h2>
+  <p>Send us an enquiry and we'll call you back.</p>
+  <form id="contactForm" novalidate>
+    <label for="name">Your name</label>
+    <input id="name" type="text" required>
+    <label for="phone">Phone number (11 digits)</label>
+    <input id="phone" type="tel" placeholder="03001234567" inputmode="numeric" required>
+    <label for="topic">I want to</label>
+    <select id="topic"><option>Place an order</option><option>Book a table</option><option>Ask a question</option></select>
+    <label for="note">Message</label>
+    <textarea id="note" rows="3"></textarea>
+    <p><button class="btn" type="submit" style="margin-top:16px">Send</button></p>
+    <div id="msg" class="msg" role="status"></div>
+  </form>
+</section>
+
+<footer>
+  <p><strong>Dera Chai &amp; Co.</strong> · 12 Mall Road, Lahore</p>
+  <p>Open daily 9:00 AM – 11:00 PM</p>
+</footer>
+
+<script>
+document.getElementById('contactForm').addEventListener('submit', function(e){
+  e.preventDefault();
+  var name = document.getElementById('name').value.trim();
+  var phone = document.getElementById('phone').value.trim();
+  var msg = document.getElementById('msg');
+  if(!name){ msg.className='msg error'; msg.textContent='Please enter your name.'; return; }
+  if(!/^\d{11}$/.test(phone)){ msg.className='msg error'; msg.textContent='Phone number must be exactly 11 digits.'; return; }
+  msg.className='msg ok';
+  msg.textContent='Shukriya, ' + name + '! We will call you on ' + phone + ' soon.';
+  this.reset();
+});
+</script>
+</body>
+</html>

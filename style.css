@@ -1,0 +1,30 @@
+:root{--cream:#FFF6E5;--brown:#3B2314;--saffron:#E39A1B;--green:#4F7A4A}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Poppins',sans-serif;background:var(--cream);color:var(--brown);line-height:1.6}
+h1,h2,h3{font-family:'Playfair Display',serif}
+header{background:var(--brown);color:var(--cream);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;padding:14px 5%}
+header .brand{font-family:'Playfair Display',serif;font-size:1.5rem;color:var(--saffron);font-weight:700}
+nav a{color:var(--cream);text-decoration:none;margin-left:20px;font-weight:500}
+nav a:hover,nav a.active{color:var(--saffron)}
+.hero{text-align:center;padding:90px 5%;background:linear-gradient(135deg,var(--saffron),#f3c35f);}
+.hero h1{font-size:clamp(2.2rem,6vw,4rem)}
+.hero p{font-size:1.2rem;margin:12px 0 24px}
+.btn{display:inline-block;background:var(--brown);color:var(--cream);padding:12px 28px;border:0;border-radius:30px;font:600 1rem 'Poppins',sans-serif;text-decoration:none;cursor:pointer}
+.btn:hover{background:var(--green)}
+section{padding:60px 5%;max-width:1100px;margin:auto}
+section h2{font-size:2rem;margin-bottom:8px;color:var(--brown)}
+section h3{color:var(--green);margin:30px 0 14px;border-bottom:2px solid var(--saffron);display:inline-block}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.card{background:#fff;border-radius:16px;padding:22px;box-shadow:0 4px 14px rgba(59,35,20,.12);transition:transform .2s}
+.card:hover{transform:translateY(-4px)}
+.card .emoji{font-size:2.4rem}
+.card h4{font-family:'Playfair Display',serif;font-size:1.2rem;margin:6px 0}
+.card .price{color:var(--saffron);font-weight:700;margin-top:8px}
+form{background:#fff;padding:28px;border-radius:16px;box-shadow:0 4px 14px rgba(59,35,20,.12);max-width:520px}
+label{display:block;font-weight:600;margin:12px 0 4px}
+input,select,textarea{width:100%;padding:10px;border:2px solid #e8d9bd;border-radius:10px;font:inherit}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--saffron)}
+.msg{margin-top:14px;font-weight:600}.msg.error{color:#b3261e}.msg.ok{color:var(--green)}
+footer{background:var(--brown);color:var(--cream);text-align:center;padding:26px 5%;margin-top:40px}
+footer strong{color:var(--saffron)}
+.hours{display:grid;grid-template-columns:max-content 1fr;gap:6px 24px;margin-top:14px}
