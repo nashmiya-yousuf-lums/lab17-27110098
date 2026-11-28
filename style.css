@@ -9,7 +9,7 @@ nav a:hover,nav a.active{color:var(--saffron)}
 .hero{text-align:center;padding:90px 5%;background:linear-gradient(135deg,var(--saffron),#f3c35f);}
 .hero h1{font-size:clamp(2.2rem,6vw,4rem)}
 .hero p{font-size:1.2rem;margin:12px 0 24px}
-.btn{display:inline-block;background:var(--brown);color:var(--cream);padding:12px 28px;border:0;border-radius:30px;font:600 1rem 'Poppins',sans-serif;text-decoration:none;cursor:pointer}
+.btn{display:inline-block;background:var(--green);color:var(--cream);padding:12px 28px;border:0;border-radius:30px;font:600 1rem 'Poppins',sans-serif;text-decoration:none;cursor:pointer}
 .btn:hover{background:var(--green)}
 section{padding:60px 5%;max-width:1100px;margin:auto}
 section h2{font-size:2rem;margin-bottom:8px;color:var(--brown)}
